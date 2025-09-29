@@ -1,0 +1,5 @@
+{
+  "name": "VBA Macro Generator",
+  "description": "An intelligent web application that generates VBA macro code for Microsoft Excel based on a user's natural language description. It utilizes the Gemini API to understand the request and produce ready-to-use, high-quality code.",
+  "requestFramePermissions": []
+}
